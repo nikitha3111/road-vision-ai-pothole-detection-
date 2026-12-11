@@ -1,0 +1,10 @@
+# Recommended for Python 3.11 on Windows
+ultralytics>=8.2,<9
+opencv-python>=4.8,<5
+numpy>=1.24,<2
+Pillow>=10
+Flask>=3,<4
+flask-cors>=4
+Werkzeug>=3
+pandas>=2
+tqdm>=4.66
